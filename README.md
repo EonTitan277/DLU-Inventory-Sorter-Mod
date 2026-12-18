@@ -21,9 +21,9 @@ This mod adds a new item that rearranges a player's backpack when double-clicked
 - 🐍 Python
 - 👷 [lcdr's Assembly](https://github.com/lcdr/Assembly)
 - 📂 Unpacked LU Client
-- 🖥️ DLU Installation
+- 🖥️ [DarkflameServer](https://github.com/DarkflameUniverse/DarkflameServer) Installation
 
-## Installation
+## 📥 How to install
 
 1. Copy the contents of the `client_patch` folder into your unpacked LU client folder.
    - If you have a `client` folder inside your unpacked LU client folder, then paste the contents of `client_patch` there too.
@@ -42,4 +42,5 @@ This mod adds a new item that rearranges a player's backpack when double-clicked
 
 Use the default LOT of `17000` throughout unless you intentionally require a different one.
 
-After patching, replace the original client/server database and locale files with the patched copies, rebuild or restart the DLU server, and deploy the updated client files.
+**After patching**:
+- Replace the original client/server *database* and *locale* files with the patched copies and restart the DLU server.
