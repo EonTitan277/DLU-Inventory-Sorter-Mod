@@ -4,5 +4,6 @@ vanilla/
 *.lnk
 *.md
 *.txt
+*.zip
 
 !README.md
