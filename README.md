@@ -2,6 +2,8 @@
 
 This mod adds a new item that rearranges a player's backpack when double-clicked.
 
+>I will try to keep this mod up to date with the latest DarkflameServer code, but cannot make that a guarantee.
+
 ## 🔧 What it does
 
 - Sorts the Items bag into these categories:
@@ -21,7 +23,7 @@ This mod adds a new item that rearranges a player's backpack when double-clicked
 - 🐍 Python
 - 👷 [lcdr's Assembly](https://github.com/lcdr/Assembly)
 - 📂 Unpacked LU Client
-- 🖥️ [DarkflameServer](https://github.com/DarkflameUniverse/DarkflameServer) Installation
+- 🖥️ [DarkflameServer](https://github.com/DarkflameUniverse/DarkflameServer) Installation (commit **def1a30**)
 
 ## 📥 How to install
 
