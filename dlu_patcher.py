@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 from typing import List, Optional, Tuple
 
-DEFAULT_ITEM_ID = 17000
+DEFAULT_ITEM_ID = 18000
 SERVER_PATCH_DIRECTORY = Path(__file__).resolve().parent / "server_patch"
 SERVER_SOURCE_PATTERNS = {
     Path("dGame/dGameMessages/GameMessages.cpp"): (

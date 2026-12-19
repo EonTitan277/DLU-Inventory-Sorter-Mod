@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 from typing import Optional, Tuple
 
-DEFAULT_ITEM_ID = 17000
+DEFAULT_ITEM_ID = 18000
 
 
 class PatchError(RuntimeError):

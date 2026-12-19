@@ -43,7 +43,7 @@ This mod adds a new item that rearranges a player's backpack when double-clicked
 6. Run `python locale_patcher.py` and enter the same item LOT.
 7. Run `python dlu_item-id_patcher.py --server-directory "path\to\your\DarkflameServer\source\directory"`. The script copies the modded server files into that source tree.
 
-Use the default LOT of `17000` throughout unless you intentionally require a different one.
+Use the default LOT of `18000` throughout unless you intentionally require a different one.
 
 **After patching**:
 - Replace the original client/server *database* and *locale* files with the patched copies and restart the DLU server.

@@ -5809,7 +5809,7 @@ void GameMessages::HandleClientItemConsumed(RakNet::BitStream& inStream, Entity*
 	}
 	LOT itemLot = item->GetLot();
 
-	if (itemLot == 17000) {
+	if (itemLot == 18000) {
 		auto* items = inventory->GetInventory(eInventoryType::ITEMS);
 		std::map<LWOOBJID, uint32_t> originalSlots;
 		for (const auto& [itemId, inventoryItem] : items->GetItems()) {

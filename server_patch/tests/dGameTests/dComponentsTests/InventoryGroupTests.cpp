@@ -115,36 +115,36 @@ TEST_F(InventoryGroupTests, SortItemsByCategoryUsesSequentialSlotsInRequestedOrd
 }
 
 TEST_F(InventoryGroupTests, SortItemsByCategoryPlacesInventorySorterFirst) {
-	AddItemLot(17000, 1, eItemType::CONSUMABLE, "Inventory Sorter");
+	AddItemLot(18000, 1, eItemType::CONSUMABLE, "Inventory Sorter");
 	AddItemLot(2000, 1, eItemType::CONSUMABLE, "Healing item");
 	AddItemBehavior(2000, 3000, 4000, BehaviorTemplate::HEAL);
 
 	inventory->AddItem(2000, 1, eLootSourceType::NONE, eInventoryType::ITEMS);
-	inventory->AddItem(17000, 1, eLootSourceType::NONE, eInventoryType::ITEMS);
+	inventory->AddItem(18000, 1, eLootSourceType::NONE, eInventoryType::ITEMS);
 
 	auto* items = inventory->GetInventory(eInventoryType::ITEMS);
 	items->SortItemsByCategory();
 
 	const auto slots = items->GetSlots();
 	ASSERT_EQ(slots.size(), 2u);
-	EXPECT_EQ(slots.at(0)->GetLot(), 17000);
+	EXPECT_EQ(slots.at(0)->GetLot(), 18000);
 	EXPECT_EQ(slots.at(1)->GetLot(), 2000);
 }
 
 TEST_F(InventoryGroupTests, SortItemsByCategoryPreservesStacksWithoutSplittingOrMerging) {
-	AddItemLot(17000, 10);
+	AddItemLot(18000, 10);
 	AddItemLot(2617, 1);
-	AddItemBehavior(17000, 3000, 4000, BehaviorTemplate::HEAL);
+	AddItemBehavior(18000, 3000, 4000, BehaviorTemplate::HEAL);
 
 	inventory->AddItem(2617, 1, eLootSourceType::NONE, eInventoryType::ITEMS);
-	inventory->AddItem(17000, 15, eLootSourceType::NONE, eInventoryType::ITEMS);
+	inventory->AddItem(18000, 15, eLootSourceType::NONE, eInventoryType::ITEMS);
 
 	auto* items = inventory->GetInventory(eInventoryType::ITEMS);
 	items->SortItemsByCategory();
 
 	uint32_t total = 0;
 	for (const auto& [slot, item] : items->GetSlots()) {
-		if (item->GetLot() == 17000) {
+		if (item->GetLot() == 18000) {
 			total += item->GetCount();
 			EXPECT_TRUE(slot == 0 || slot == 1);
 		}

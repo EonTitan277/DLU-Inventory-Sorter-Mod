@@ -254,8 +254,8 @@ uint32_t Inventory::SortItemsByCategory() {
 	}
 
 	std::stable_sort(sortedItems.begin(), sortedItems.end(), [](const CategorizedItem& lhs, const CategorizedItem& rhs) {
-		const bool lhsIsSorter = lhs.item->GetLot() == 17000;
-		const bool rhsIsSorter = rhs.item->GetLot() == 17000;
+		const bool lhsIsSorter = lhs.item->GetLot() == 18000;
+		const bool rhsIsSorter = rhs.item->GetLot() == 18000;
 		if (lhsIsSorter != rhsIsSorter) {
 			return lhsIsSorter;
 		}

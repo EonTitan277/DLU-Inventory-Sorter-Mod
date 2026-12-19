@@ -13,7 +13,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-DEFAULT_ITEM_ID = 17000
+DEFAULT_ITEM_ID = 18000
 ICON_ASSET = r"..\..\textures\ui\inventory\misc\inventory_sorter.dds"
 
 
