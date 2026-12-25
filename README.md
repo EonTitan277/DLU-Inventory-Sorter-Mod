@@ -1,8 +1,8 @@
 # 📦 DLU Inventory Sorter Mod
 
-This mod adds a new item that rearranges a player's backpack when double-clicked.
+>I will no longer keep this mod up to date. Use [LU Client Inventory Sorter](https://github.com/EonTitan277/LU_Client_Inventory_Sorter) instead.
 
->I will try to keep this mod up to date with the latest DarkflameServer code, but cannot make that a guarantee.
+DLU Inventory Sorter Mod adds a new item that rearranges a player's backpack when double-clicked.
 
 ## 🔧 What it does
 
